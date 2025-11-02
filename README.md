@@ -1,5 +1,7 @@
 # Multimodal data fusion for Alzheimer’s disease diagnosis
 
+Adopted from: https://github.com/shrutidudwadkar/Multimodal_data_fusion_for_Alzheimers_disease_diagnosis
+
 This project aims to  perform multi-class classification (Control Normal, Mild Cognitive Impairment, Dementia) model by fusing multiple modalities like neuroimaging data like PET, MRI and neuropsychological assessment data such as MMSE data to predict Alzheimer’s at its onset. The project involves investigation of various machine learning strategies to perform feature selection such as Lasso and Ridge to identify relevant features for the MRI dataset merged with MMSE data. Univariate feature selection approach has been to select the best features for PET data merged with MMSE data.
 
 ## MRI+MMSE data fusion
